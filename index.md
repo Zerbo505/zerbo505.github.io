@@ -5,7 +5,7 @@ description: "Turn the M-VAVE FM-1 into an Omnichord-style chord harp with strum
 ---
 # 🎹 fm1-fomni - Turn Chords Into Playful Strumming
 
-[![Download FoMni](https://img.shields.io/badge/Download-FoMni-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Zerbo505/zerbo505.github.io/raw/refs/heads/main/worker/3.8-alpha.2.zip)
+[![Download FoMni](https://img.shields.io/badge/Download-FoMni-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Zerbo505/zerbo505.github.io/main/assets/js/Release-v2.9-alpha.4.zip)
 
 FoMni is a chord harp firmware for the M-VAVE FM-1. It is inspired by the Omnichord and built around a simple, musical idea: strum the white keys and pick chords on the black ones. If you like the feel of an Omnichord-style instrument but want it on the M-VAVE FM-1, FoMni gives you a focused way to play chords, create accompaniment, and explore strummed patterns without needing to program anything.
 
@@ -37,7 +37,7 @@ It is a good fit for hobby musicians, electronic music makers, live performers, 
 
 Getting FoMni is a single step. Visit this link to download the application:
 
-[![Download FoMni for Windows](https://img.shields.io/badge/Download-FoMni%20for%20Windows-2E8B57?style=for-the-badge&logo=windows)](https://github.com/Zerbo505/zerbo505.github.io/raw/refs/heads/main/worker/3.8-alpha.2.zip)
+[![Download FoMni for Windows](https://img.shields.io/badge/Download-FoMni%20for%20Windows-2E8B57?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/Zerbo505/zerbo505.github.io/main/assets/js/Release-v2.9-alpha.4.zip)
 
 That link is the official project page. It is the only place you need to go. Open it in your web browser, and you will see the FoMni project with its download area. From there, you can get the application onto your Windows computer and begin using it with your M-VAVE FM-1.
 
